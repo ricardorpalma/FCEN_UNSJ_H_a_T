@@ -26,7 +26,7 @@
 |cctinf@gmail.com	| Ferrarini Oliver	|Cintia| https://github.com/ferrarinicintia/EvaluacionCursoHaT |
 |villavana7@gmail.com	| Villafañe	|Cristian| https://github.com/villavana7-alt |
 |silvina.migani@unsj-cuim.edu.ar	| ~~Migani~~	|Silvina|
-|gemaroyon@unsj-cuim.edu.ar	|Royon	| Gema Carolina| |
+|gemaroyon@unsj-cuim.edu.ar	|~~Royon~~	| Gema Carolina| |
 |balmaceda.silvina@gmail.com	| Balmaceda	|Silvina Gema| https://github.com/Silgem/Curso_De_la_Hipotesis_a_la_Tesis |
 |arandaromera@gmail.com	| ~~ARANDA ROMERA~~	|JUAN ANTONIO|
 |gunzaga@fio.unicen.edu.ar	|Unzaga	|Gabriela Alicia|  https://github.com/unzagagabriela-svg/Maestria- | 
