@@ -21,13 +21,13 @@
 |aacaroselli@gmail.com	|Caroselli	|Alejandra Analía|   | 
 |olmedogonzalomatias@gmail.com	| ~~Olmedo~~	|Gonzalo Matías|
 |sergio.zapata.diaz@gmail.com	|Zapata	|Sergio| https://github.com/ideiUNSJ/szapataCursoHaT |
-|claudiofuentesbravo@gmail.com	|Fuentes	|Claudio| Pendeinte |
+|claudiofuentesbravo@gmail.com	|Fuentes	|Claudio| https://github.com/claudiofuentesbravo-dev |
 |sebasgarciafontana@gmail.com	| **Duplicado**   García Fontana	|Sebastián José| | 
 |cctinf@gmail.com	| Ferrarini Oliver	|Cintia| https://github.com/ferrarinicintia/EvaluacionCursoHaT |
-|villavana7@gmail.com	| Villafañe	|Cristian|  |
+|villavana7@gmail.com	| Villafañe	|Cristian| https://github.com/villavana7-alt |
 |silvina.migani@unsj-cuim.edu.ar	| ~~Migani~~	|Silvina|
 |gemaroyon@unsj-cuim.edu.ar	|Royon	| Gema Carolina| |
-|balmaceda.silvina@gmail.com	| Balmaceda	|Silvina Gema| |
+|balmaceda.silvina@gmail.com	| Balmaceda	|Silvina Gema| https://github.com/Silgem/Curso_De_la_Hipotesis_a_la_Tesis |
 |arandaromera@gmail.com	| ~~ARANDA ROMERA~~	|JUAN ANTONIO|
 |gunzaga@fio.unicen.edu.ar	|Unzaga	|Gabriela Alicia|  https://github.com/unzagagabriela-svg/Maestria- | 
 |mmartinez16577@gmail.com	|MARTINEZ	|MARCELA LILIANA| https://github.com/Marcela842 |
