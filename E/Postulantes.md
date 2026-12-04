@@ -20,7 +20,7 @@
 |francisalcaras.1008@gmail.com	| ~~Alcaras Bustos~~	|Francis Gabriela Janet|  |
 |aacaroselli@gmail.com	|Caroselli	|Alejandra Analía|   | 
 |olmedogonzalomatias@gmail.com	| ~~Olmedo~~	|Gonzalo Matías|
-|sergio.zapata.diaz@gmail.com	|Zapata	|Sergio| Pendiente |
+|sergio.zapata.diaz@gmail.com	|Zapata	|Sergio| https://github.com/ideiUNSJ/szapataCursoHaT |
 |claudiofuentesbravo@gmail.com	|Fuentes	|Claudio| Pendeinte |
 |sebasgarciafontana@gmail.com	| **Duplicado**   García Fontana	|Sebastián José| | 
 |cctinf@gmail.com	| Ferrarini Oliver	|Cintia| https://github.com/ferrarinicintia/EvaluacionCursoHaT |
