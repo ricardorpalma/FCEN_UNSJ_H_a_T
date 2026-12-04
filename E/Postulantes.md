@@ -10,7 +10,7 @@
 |flavia.millan@gmail.com	| Millán Tejada	|Ilda Flavia| https://github.com/flaviamillan/cursodelahipotesisalatesis  |
 |sebasgarciafontana@gmail.com	|Garcia Fontana	|Sebastian José|https://github.com/Sakarrex/EntregaHaT  | 
 |lilianaromera@gmail.com	|Romera	|Liliana Graciela| Pendiente |
-|pamecontreras2602@gmail.com	|Contreras	|Jaquelina Pamela| Pendiente | 
+|pamecontreras2602@gmail.com	|Contreras	|Jaquelina Pamela| https://github.com/pamejcontreras0301/Entrega_PC | 
 |tomasagustinvida@gmail.com	|Vida	|Tomás| https://github.com/TavvOgia/Vida_Tomas_Curso_H_a_T  | 
 |malcober@unsj-cuim.edu.ar	|~~Alcober~~	|Agustina| |
 |jazminpavetti@gmail.com	| ~~Pavetti~~	|Jazmín| |
